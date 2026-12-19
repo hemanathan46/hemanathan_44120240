@@ -1,0 +1,167 @@
+movie_id,title,language,genres,year,rating,plot
+M001,Sweet Heart,English,Romance,2016,8.8,A bank clerk and a visiting stranger in Lisbon slowly fall for each other despite very different plans.
+M002,Crazy Holiday,Tamil,Comedy|Family,2003,7.5,A young journalist and an unlikely partner in Chennai take a silly bet that spirals out of control.
+M003,Tiny Kite,Telugu,Family,2002,5.5,Three cousins in Hyderabad team up to save their grandmother's beloved neighbourhood shop.
+M004,Making of the Reformer,Tamil,Biography,2016,5.7,Follows the early years of a determined young journalist who changes a whole town in Kolkata.
+M005,Cold Cipher,Hindi,Thriller|Mystery,2009,7.2,A taxi driver in Seoul receives a call that pulls them into a tense race against time.
+M006,Cozy Picnic,English,Family|Animation,1998,7.0,Three cousins in Chennai team up to save their grandmother's beloved neighbourhood shop.
+M007,Dragon Gate,Malayalam,Fantasy|Family,2006,7.6,A young food-truck owner discovers a doorway to a kingdom where the rules of nature are different.
+M008,Midnight Heist,Hindi,Crime|Action|Thriller,2013,7.6,A village postmaster in Jaipur is drawn into the city's underworld after an unexpected debt.
+M009,Giggling Robots,Telugu,Animation|Musical,2016,6.0,A tiny robot in Madurai sets out to find a missing friend across a colourful world.
+M010,Summer Postcard,Tamil,Romance|Drama|Musical,2005,5.7,A retired army officer and a visiting stranger in Seoul slowly fall for each other despite very different plans.
+M011,Open Umbrella,English,Romance,1996,5.7,A schoolteacher and a visiting stranger in Busan slowly fall for each other despite very different plans.
+M012,Pale Well,Korean,Horror|Thriller,2017,7.1,A librarian moves into an old house near Lisbon and begins to hear unexplained sounds at night.
+M013,Silent Bridge,Malayalam,Drama|Romance,2007,5.7,"Over a single monsoon, a auto mechanic from Austin faces a choice between duty and personal dreams."
+M014,Jolly Journey,Malayalam,Animation|Comedy,2009,5.6,A group of animal friends puts on a grand show to save their home.
+M015,Shadow Signal,English,Thriller|Action|Mystery,2012,5.5,"After witnessing something odd, a retired army officer in Jaipur realises someone is watching every move."
+M016,Last Cipher,Hindi,Thriller|Action,1997,5.6,A schoolteacher must find who is behind a series of threatening messages before the deadline passes.
+M017,Sharp Ledger,Malayalam,Crime|Drama,1995,7.1,A junior chef in Leeds is drawn into the city's underworld after an unexpected debt.
+M018,Ivory Train,Tamil,Mystery|Crime,1995,9.0,A schoolteacher in Hyderabad sets out to learn who left a puzzling object on the doorstep.
+M019,Hidden Trail,Hindi,Adventure|Fantasy,2013,8.3,A night-shift nurse from Pune joins a risky expedition to find a legendary place marked on an old map.
+M020,Emerald Island,Tamil,Adventure|Action,1995,8.6,A radio host from Mumbai joins a risky expedition to find a legendary place marked on an old map.
+M021,Iron Racket,Malayalam,Crime|Drama,2023,8.7,A schoolteacher in Lisbon is drawn into the city's underworld after an unexpected debt.
+M022,Fearless Convoy,Tamil,Action|Crime|Thriller,2002,6.5,A food-truck owner gets pulled into a high-speed chase across Mumbai to stop a dangerous plan.
+M023,Parallel Cycle,Tamil,Sci-Fi|Adventure|Thriller,2015,7.1,"When strange signals reach Austin, a food-truck owner becomes the first to decode them."
+M024,Lucky Mix-Up,Tamil,Comedy|Family,1999,7.5,"When a schoolteacher from Busan is mistaken for someone famous, a chain of awkward misunderstandings begins."
+M025,Open Promise,Telugu,Romance|Comedy|Drama,2017,5.4,A radio host in Madurai finds love through a series of misdelivered messages.
+M026,Furious Convoy,English,Action,2010,5.5,A librarian gets pulled into a high-speed chase across Pune to stop a dangerous plan.
+M027,Neon Paradox,Tamil,Sci-Fi|Thriller,2014,7.7,"When strange signals reach Mumbai, a young journalist becomes the first to decode them."
+M028,Merry Holiday,Hindi,Family|Adventure|Comedy,2013,8.6,A night-shift nurse and the kids next door plan a surprise festival for Seoul.
+M029,Savage Convoy,English,Action|Crime,2009,7.3,A food-truck owner turned reluctant fighter must protect Hyderabad from a ruthless gang.
+M030,Last Pursuit,Malayalam,Thriller|Mystery,1995,8.9,A junior chef must find who is behind a series of threatening messages before the deadline passes.
+M031,Silent Streets,Tamil,Crime,2021,8.4,A crew led by a former village postmaster plans one last job in Mumbai.
+M032,Merry Treehouse,Tamil,Family|Comedy,2005,8.2,Three cousins in Chennai team up to save their grandmother's beloved neighbourhood shop.
+M033,Rise of the Teacher,English,Biography,2013,7.3,Follows the early years of a determined junior chef who changes a whole town in Mumbai.
+M034,Sweet Ticket,Hindi,Romance|Drama,2004,7.2,"Two old schoolmates meet again in Madurai, and an easy friendship turns into something more."
+M035,Emerald River,Tamil,Adventure,2015,8.7,A retired army officer from Hyderabad joins a risky expedition to find a legendary place marked on an old map.
+M036,Noisy Mix-Up,Malayalam,Comedy,2013,7.5,A retired army officer and an unlikely partner in Bengaluru take a silly bet that spirals out of control.
+M037,Moonlight Tune,English,Musical|Comedy,2014,5.6,A small band from Chennai tries to win a regional contest with an unusual original song.
+M038,Distant Promise,Tamil,Drama|Romance|Family,1998,8.8,"Over a single monsoon, a food-truck owner from Bengaluru faces a choice between duty and personal dreams."
+M039,Sweet Postcard,Tamil,Romance|Musical,2004,5.5,A librarian and a visiting stranger in Hyderabad slowly fall for each other despite very different plans.
+M040,Runaway Mix-Up,Tamil,Comedy|Romance,2005,7.3,"A junior chef in Bengaluru tries to pull off one small white lie, and every plan goes hilariously wrong."
+M041,Double Promotion,Tamil,Comedy|Family,2025,7.7,"A village postmaster in Lisbon tries to pull off one small white lie, and every plan goes hilariously wrong."
+M042,Blind Alibi,Telugu,Thriller|Crime|Mystery,2018,6.1,A street musician in Seoul receives a call that pulls them into a tense race against time.
+M043,Solar Protocol,Hindi,Sci-Fi|Thriller|Adventure,2013,7.9,"When strange signals reach Lisbon, a young journalist becomes the first to decode them."
+M044,Strange Guest,English,Mystery|Drama,2018,5.7,A village postmaster pieces together small details to solve an old riddle in Kochi.
+M045,Silent Courtyard,Telugu,Drama,2002,6.8,"Over a single monsoon, a bank clerk from Busan faces a choice between duty and personal dreams."
+M046,Neon Drift,Tamil,Sci-Fi|Adventure,1999,7.2,"In a near-future Austin, a librarian discovers a machine that behaves in impossible ways."
+M047,Double Holiday,English,Comedy|Family,2023,5.7,A bank clerk and an unlikely partner in Lisbon take a silly bet that spirals out of control.
+M048,Tender Postcard,Tamil,Romance|Musical,2003,7.2,A schoolteacher and a visiting stranger in Hyderabad slowly fall for each other despite very different plans.
+M049,Overdue Baraat,Tamil,Comedy,2025,8.3,"When a librarian from Kochi is mistaken for someone famous, a chain of awkward misunderstandings begins."
+M050,Thunder Outlaw,English,Action|Thriller|Crime,1997,8.4,A taxi driver turned reluctant fighter must protect Seoul from a ruthless gang.
+M051,Black Village,Malayalam,Horror|Mystery,2023,6.4,A wedding planner moves into an old house near Busan and begins to hear unexplained sounds at night.
+M052,Quiet Letters,Tamil,Drama,2010,8.8,A food-truck owner returns to Leeds after many years and reopens old wounds in the community.
+M053,Distant Courtyard,Tamil,Drama|Biography|Romance,2005,5.7,A young journalist in Kolkata must rebuild a strained family relationship over one difficult year.
+M054,Borrowed Courtyard,Tamil,Drama|Family|Biography,2016,7.0,A auto mechanic returns to Madurai after many years and reopens old wounds in the community.
+M055,Happy Secret,Telugu,Family|Animation,2022,6.0,Three cousins in Lisbon team up to save their grandmother's beloved neighbourhood shop.
+M056,Neon Contract,Malayalam,Crime|Action,2006,8.1,An honest detective in Jaipur follows a trail of money that leads close to home.
+M057,Wedding Baraat,Tamil,Comedy|Romance|Family,2023,7.0,"A bank clerk in Lisbon tries to pull off one small white lie, and every plan goes hilariously wrong."
+M058,Enchanted Lantern,Hindi,Fantasy,2011,8.8,"In a land of floating islands, a wedding planner sets out to restore a lost crown."
+M059,Cursed Chapel,Hindi,Horror,2016,8.8,Visitors to a remote village outside Kolkata learn the locals follow a strange rule after dark.
+M060,Fading Inheritance,Telugu,Drama,2012,6.5,"Over a single monsoon, a street musician from Mumbai faces a choice between duty and personal dreams."
+M061,Distant Map,Telugu,Adventure|Family|Action,2002,6.1,A cricket coach from Austin joins a risky expedition to find a legendary place marked on an old map.
+M062,Fading Courtyard,Telugu,Drama|Biography,2006,5.8,A street musician returns to Kolkata after many years and reopens old wounds in the community.
+M063,Blind Deadline,English,Thriller|Crime|Action,1996,6.8,A retired army officer must find who is behind a series of threatening messages before the deadline passes.
+M064,Burning Vengeance,Telugu,Action|Crime,2002,6.9,A librarian gets pulled into a high-speed chase across Hyderabad to stop a dangerous plan.
+M065,Silent Inheritance,Hindi,Drama|Family,2019,8.4,A cricket coach returns to Madurai after many years and reopens old wounds in the community.
+M066,Happy Kite,English,Family,2009,7.6,A auto mechanic and the kids next door plan a surprise festival for Hyderabad.
+M067,Moonlit Postcard,Hindi,Romance|Musical,2001,6.6,A retired army officer in Pune finds love through a series of misdelivered messages.
+M068,Ivory Painting,English,Mystery,1997,6.7,A wedding planner in Lisbon sets out to learn who left a puzzling object on the doorstep.
+M069,Broken Verdict,Telugu,Drama|Biography,1999,8.1,A taxi driver in Seoul must rebuild a strained family relationship over one difficult year.
+M070,Orbital Engine,Malayalam,Sci-Fi|Thriller|Mystery,2023,8.5,"When strange signals reach Seoul, a village postmaster becomes the first to decode them."
+M071,Legacy of the Reformer,Korean,Biography,1999,8.4,A fictional portrait of a schoolteacher from Jaipur who overcomes hardship to achieve an unlikely goal.
+M072,Hidden Border,English,Thriller|Mystery,2018,8.3,"After witnessing something odd, a wedding planner in Austin realises someone is watching every move."
+M073,Curious Case,Tamil,Mystery|Crime|Drama,2005,8.0,A taxi driver pieces together small details to solve an old riddle in Pune.
+M074,Lost Summit,English,Adventure|Action,2002,6.0,A cricket coach from Bengaluru joins a risky expedition to find a legendary place marked on an old map.
+M075,Encore Night,Tamil,Musical|Comedy|Family,2005,8.2,A wedding planner forms a choir that brings a divided neighbourhood together.
+M076,Rising Island,Hindi,Adventure,2016,7.3,A junior chef from Hyderabad joins a risky expedition to find a legendary place marked on an old map.
+M077,Borrowed Letters,Hindi,Drama,1997,5.6,A schoolteacher in Jaipur must rebuild a strained family relationship over one difficult year.
+M078,Mismatched Holiday,Telugu,Comedy|Family,2025,8.2,A village postmaster and an unlikely partner in Mumbai take a silly bet that spirals out of control.
+M079,Giggling Journey,Hindi,Animation|Comedy|Fantasy,2022,8.3,A shy cloud learns to dance with the wind and finds new friends.
+M080,Happy Picnic,Malayalam,Family|Comedy,2021,6.4,A taxi driver and the kids next door plan a surprise festival for Hyderabad.
+M081,Solar Archive,Hindi,Sci-Fi|Adventure,2003,7.7,"In a near-future Kolkata, a street musician discovers a machine that behaves in impossible ways."
+M082,Crooked Streets,Tamil,Crime|Drama,2024,8.7,A crew led by a former retired army officer plans one last job in Hyderabad.
+M083,Thunder Rampage,Tamil,Action,2014,6.9,A street musician gets pulled into a high-speed chase across Hyderabad to stop a dangerous plan.
+M084,Crooked Mansion,Hindi,Horror,2004,8.5,A young journalist working a late shift in Bengaluru notices something unsettling in the building.
+M085,Gentle Garden,Tamil,Family|Animation|Adventure,2018,6.7,A curious child and a stray puppy in Jaipur bring an entire street together.
+M086,Lunar Horizon,English,Sci-Fi|Thriller,2015,5.8,"When strange signals reach Coimbatore, a auto mechanic becomes the first to decode them."
+M087,Winter Inheritance,English,Drama,1997,8.2,A auto mechanic returns to Austin after many years and reopens old wounds in the community.
+M088,Iron Outlaw,Hindi,Action,2009,7.7,A auto mechanic gets pulled into a high-speed chase across Chennai to stop a dangerous plan.
+M089,Clouded Key,Hindi,Mystery|Crime,2011,6.7,A night-shift nurse pieces together small details to solve an old riddle in Chennai.
+M090,Wild Voyage,Korean,Adventure|Fantasy,2006,7.5,A retired army officer follows a century-old clue through mountains and rivers.
+M091,Mythic Oath,English,Fantasy|Adventure|Animation,1996,5.7,"In a land of floating islands, a radio host sets out to restore a lost crown."
+M092,Tender Coast,Telugu,Romance|Comedy|Drama,2002,7.0,A schoolteacher and a visiting stranger in Pune slowly fall for each other despite very different plans.
+M093,Hidden Pursuit,English,Thriller|Crime,2024,6.4,A junior chef in Coimbatore receives a call that pulls them into a tense race against time.
+M094,Strange Painting,Hindi,Mystery|Drama,2013,7.7,A schoolteacher pieces together small details to solve an old riddle in Seoul.
+M095,Empty Well,Tamil,Horror,2009,8.6,A bank clerk moves into an old house near Pune and begins to hear unexplained sounds at night.
+M096,Sweet Café,English,Romance,2015,8.6,A cricket coach in Kolkata finds love through a series of misdelivered messages.
+M097,Tiny Parade,Hindi,Animation|Musical,2022,7.9,A group of animal friends puts on a grand show to save their home.
+M098,Enchanted Forest,English,Fantasy|Animation|Family,2024,8.9,A radio host receives a mysterious gift that opens a hidden magical world.
+M099,Furious Highway,Malayalam,Action|Adventure,2010,9.0,"When a convoy is hijacked outside Seoul, a former young journalist leads a daring rescue."
+M100,Accidental Reunion,Hindi,Comedy,2008,5.7,A food-truck owner and an unlikely partner in Austin take a silly bet that spirals out of control.
+M101,Bubble Parade,English,Animation|Musical|Comedy,2007,7.1,A group of animal friends puts on a grand show to save their home.
+M102,Quiet Inheritance,Tamil,Drama|Family,1996,7.1,A junior chef returns to Chennai after many years and reopens old wounds in the community.
+M103,Empty Lantern,Hindi,Horror|Thriller|Mystery,2005,7.2,A village postmaster moves into an old house near Pune and begins to hear unexplained sounds at night.
+M104,Broken Home,Malayalam,Drama,2001,6.8,A schoolteacher returns to Leeds after many years and reopens old wounds in the community.
+M105,Festival Studio,English,Musical|Comedy,1998,8.9,A small band from Kochi tries to win a regional contest with an unusual original song.
+M106,Moonlight Spotlight,English,Musical|Romance,2016,7.6,A wedding planner forms a choir that brings a divided neighbourhood together.
+M107,Crimson Chase,English,Action|Thriller,2005,7.2,A young journalist turned reluctant fighter must protect Pune from a ruthless gang.
+M108,Unsolved Manuscript,Hindi,Mystery,2021,5.6,A bank clerk pieces together small details to solve an old riddle in Jaipur.
+M109,Broken Bridge,Hindi,Drama,1995,7.1,"Over a single monsoon, a wedding planner from Austin faces a choice between duty and personal dreams."
+M110,Dragon Crown,Hindi,Fantasy,1999,6.0,"In a land of floating islands, a food-truck owner sets out to restore a lost crown."
+M111,Broken Border,Hindi,Thriller|Action|Crime,2025,7.6,A taxi driver must find who is behind a series of threatening messages before the deadline passes.
+M112,Crooked Mirror,Telugu,Horror|Mystery|Thriller,1996,7.2,A food-truck owner moves into an old house near Hyderabad and begins to hear unexplained sounds at night.
+M113,Life of the Teacher,English,Biography,2010,6.3,Follows the early years of a determined schoolteacher who changes a whole town in Busan.
+M114,Furious Siege,Telugu,Action|Thriller,2020,8.3,"When a convoy is hijacked outside Hyderabad, a former food-truck owner leads a daring rescue."
+M115,Starlit Tower,Malayalam,Fantasy|Animation,2017,8.3,A wedding planner receives a mysterious gift that opens a hidden magical world.
+M116,Magic Picnic,Malayalam,Family|Animation,2012,8.2,A retired army officer and the kids next door plan a surprise festival for Hyderabad.
+M117,Dark Cipher,Malayalam,Thriller|Crime,2024,7.6,A young journalist must find who is behind a series of threatening messages before the deadline passes.
+M118,Mismatched Landlord,English,Comedy|Family,2025,8.8,"A cricket coach in Lisbon tries to pull off one small white lie, and every plan goes hilariously wrong."
+M119,Rising Compass,Korean,Adventure,1996,7.8,A taxi driver follows a century-old clue through mountains and rivers.
+M120,Silver Spell,English,Fantasy|Family|Adventure,2005,7.6,A young wedding planner discovers a doorway to a kingdom where the rules of nature are different.
+M121,Bubble Circus,Malayalam,Animation|Family,2021,7.2,A group of animal friends puts on a grand show to save their home.
+M122,Dark Pursuit,Tamil,Thriller|Mystery|Action,1998,8.1,A wedding planner must find who is behind a series of threatening messages before the deadline passes.
+M123,Binary Protocol,Tamil,Sci-Fi,2016,8.0,"In a near-future Mumbai, a auto mechanic discovers a machine that behaves in impossible ways."
+M124,Last Deadline,English,Thriller|Action,1996,6.0,A radio host must find who is behind a series of threatening messages before the deadline passes.
+M125,Summer Letters,Malayalam,Romance|Drama,2019,9.0,A auto mechanic and a visiting stranger in Mumbai slowly fall for each other despite very different plans.
+M126,Burning Fortress,Tamil,Action,2019,7.9,A taxi driver gets pulled into a high-speed chase across Madurai to stop a dangerous plan.
+M127,Silent Engine,Hindi,Sci-Fi|Mystery,2001,6.0,"When strange signals reach Pune, a cricket coach becomes the first to decode them."
+M128,Winter Season,Korean,Drama|Biography,2013,8.8,A librarian in Chennai must rebuild a strained family relationship over one difficult year.
+M129,Blind Cipher,Korean,Thriller|Crime,2013,9.1,A schoolteacher in Lisbon receives a call that pulls them into a tense race against time.
+M130,Orbital Signal,Tamil,Sci-Fi|Thriller,1998,5.7,A radio host aboard a failing space station must decide who to trust as the systems begin to disagree.
+M131,Parallel Horizon,English,Sci-Fi|Thriller,2017,5.4,"In a near-future Kolkata, a schoolteacher discovers a machine that behaves in impossible ways."
+M132,Forgotten Painting,Malayalam,Mystery|Thriller,1995,8.9,A food-truck owner in Madurai sets out to learn who left a puzzling object on the doorstep.
+M133,Borrowed Promise,Tamil,Drama,2023,6.4,A wedding planner returns to Seoul after many years and reopens old wounds in the community.
+M134,Cold Informer,Hindi,Crime|Drama,1999,8.9,An honest detective in Chennai follows a trail of money that leads close to home.
+M135,Story of the Singer,Telugu,Biography,2017,7.1,A fictional portrait of a street musician from Seoul who overcomes hardship to achieve an unlikely goal.
+M136,Grand Tune,English,Musical|Comedy,2021,9.0,A taxi driver forms a choir that brings a divided neighbourhood together.
+M137,Dragon Forest,Tamil,Fantasy|Family,2021,8.4,A young junior chef discovers a doorway to a kingdom where the rules of nature are different.
+M138,Missing Vault,Tamil,Mystery,1998,8.2,"When a valuable item vanishes from a Mumbai gathering, a wedding planner starts quietly asking questions."
+M139,Golden Island,English,Adventure,2022,6.2,A cricket coach from Leeds joins a risky expedition to find a legendary place marked on an old map.
+M140,Cursed Lantern,Tamil,Horror,2022,5.9,A retired army officer moves into an old house near Lisbon and begins to hear unexplained sounds at night.
+M141,Paper Parade,English,Animation|Family,2014,6.3,A group of animal friends puts on a grand show to save their home.
+M142,Moonlit Train,Telugu,Romance|Drama,2016,9.2,A radio host and a visiting stranger in Leeds slowly fall for each other despite very different plans.
+M143,Broken Alibi,Malayalam,Thriller,2013,8.6,A auto mechanic in Mumbai receives a call that pulls them into a tense race against time.
+M144,Wild Outlaw,Korean,Action,1997,8.7,A street musician gets pulled into a high-speed chase across Leeds to stop a dangerous plan.
+M145,Wild Temple,English,Adventure|Fantasy,2002,9.0,A night-shift nurse follows a century-old clue through mountains and rivers.
+M146,Lucky Roommates,Tamil,Comedy|Family,2007,8.4,A wedding planner and an unlikely partner in Chennai take a silly bet that spirals out of control.
+M147,Silent Hour,English,Thriller|Mystery,2011,9.0,"After witnessing something odd, a retired army officer in Madurai realises someone is watching every move."
+M148,Steel Strike,Hindi,Action|Crime|Thriller,2021,5.7,"When a convoy is hijacked outside Mumbai, a former young journalist leads a daring rescue."
+M149,Monsoon Coast,English,Romance|Musical|Drama,1997,5.5,A young journalist and a visiting stranger in Austin slowly fall for each other despite very different plans.
+M150,Sharp Syndicate,English,Crime|Thriller|Drama,2015,8.4,An honest detective in Busan follows a trail of money that leads close to home.
+M151,Cold Badge,English,Crime,1995,8.0,A crew led by a former village postmaster plans one last job in Bengaluru.
+M152,Long Season,Tamil,Drama|Family,1998,5.7,A taxi driver in Madurai must rebuild a strained family relationship over one difficult year.
+M153,Mismatched Neighbours,Hindi,Comedy|Romance|Family,2009,6.4,"When a taxi driver from Kochi is mistaken for someone famous, a chain of awkward misunderstandings begins."
+M154,Wild Rampage,English,Action|Crime,2011,8.2,A cricket coach turned reluctant fighter must protect Bengaluru from a ruthless gang.
+M155,Banana Interview,Hindi,Comedy|Family,1995,5.6,A street musician and an unlikely partner in Mumbai take a silly bet that spirals out of control.
+M156,Fearless Outlaw,Malayalam,Action|Adventure,2011,7.9,A night-shift nurse turned reluctant fighter must protect Madurai from a ruthless gang.
+M157,Bright Kite,English,Family|Animation|Comedy,2021,9.2,A bank clerk and the kids next door plan a surprise festival for Hyderabad.
+M158,Monsoon Ticket,Tamil,Romance|Drama,2023,7.0,A young journalist and a visiting stranger in Austin slowly fall for each other despite very different plans.
+M159,Melody Night,Tamil,Musical|Drama,2023,6.9,A small band from Coimbatore tries to win a regional contest with an unusual original song.
+M160,Silent Witness,Hindi,Thriller|Mystery|Crime,2009,8.1,A cricket coach in Chennai receives a call that pulls them into a tense race against time.
+M161,Cozy Treehouse,English,Family|Comedy|Animation,2006,8.1,Three cousins in Madurai team up to save their grandmother's beloved neighbourhood shop.
+M162,Pale Mansion,Tamil,Horror|Thriller,2008,5.4,A schoolteacher moves into an old house near Jaipur and begins to hear unexplained sounds at night.
+M163,Lucky Interview,Hindi,Comedy,2007,6.2,A retired army officer and an unlikely partner in Leeds take a silly bet that spirals out of control.
+M164,Rogue Convoy,Hindi,Action|Crime,2001,8.1,A retired army officer gets pulled into a high-speed chase across Hyderabad to stop a dangerous plan.
+M165,Journey of the Reformer,English,Biography,2023,7.6,Follows the early years of a determined radio host who changes a whole town in Seoul.
+M166,Noisy Landlord,Korean,Comedy|Family,1997,8.3,"A junior chef in Austin tries to pull off one small white lie, and every plan goes hilariously wrong."
